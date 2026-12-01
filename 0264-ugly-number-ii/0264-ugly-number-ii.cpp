@@ -4,7 +4,7 @@ public:
         vector<long long> res;
         res.push_back(1);
         int i2=0,i3=0,i5=0;
-        while(res.size()<2*n){
+        while(res.size()<n){
             long long a=res[i2]*2;
             long long b=res[i3]*3;
             long long c=res[i5]*5;
