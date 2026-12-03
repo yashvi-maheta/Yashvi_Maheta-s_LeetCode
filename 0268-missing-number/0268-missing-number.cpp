@@ -1,15 +1,12 @@
 class Solution {
 public:
     int missingNumber(vector<int>& nums) {
-        int i;
-        sort(nums.begin(),nums.end());
-        if(nums[0]>=1)
-            return nums[0]-1;
-        for(i=1;i<nums.size();i++){
-            if(nums[i]-nums[i-1] != 1){
-                return nums[i-1]+1;
-            }
+        int n=nums.size();
+        int expected= n*(n+1)/2;
+        int sum=0;
+        for(int i=0;i<n;i++){
+            sum+=nums[i];
         }
-        return nums[nums.size()-1]+1;
+        return expected-sum;
     }
 };
