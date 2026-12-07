@@ -20,9 +20,6 @@ public:
                     hamsters[i+1]='f';
                     count++;
                     flag=true;
-                }else if((i>0 && hamsters[i-1]=='f')){
-                    flag=true;
-                    continue;
                 }
             }
             if(!flag){
