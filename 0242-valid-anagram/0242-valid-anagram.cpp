@@ -3,16 +3,15 @@ public:
     bool isAnagram(string s, string t) {
         if(s.size()!=t.size())
             return false;
-        unordered_map<char,int> freq1;
-        unordered_map<char,int> freq2;
+        unordered_map<char,int> freq;
         for(auto ch: s){
-            freq1[ch]++;
+            freq[ch]++;
         }
         for(auto ch: t){
-            freq2[ch]++;
+            freq[ch]--;
         }
         for(int i=0;i<t.size();i++){
-            if(freq1[s[i]] != freq2[s[i]])
+            if(freq[s[i]] != 0)
                 return false;
         }
         return true;
