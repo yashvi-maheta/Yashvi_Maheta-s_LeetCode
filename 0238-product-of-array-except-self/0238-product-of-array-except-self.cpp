@@ -21,6 +21,8 @@ public:
         //     res.push_back(prefix[i]*suffix[i]);
         // }
         // return res;
+
+        //O(1)  space
         vector<int> res;
         int prefix=1;
         res.push_back(prefix);
