@@ -10,8 +10,8 @@ public:
         for(auto ch: t){
             freq[ch]--;
         }
-        for(int i=0;i<t.size();i++){
-            if(freq[s[i]] != 0)
+        for(auto p: freq){
+            if(p.second != 0)
                 return false;
         }
         return true;
