@@ -20,12 +20,11 @@ public:
         ListNode* next=head->next;
         while(curr!=NULL){
             if(curr->val==val)
-                prev->next=next;
+                prev->next=curr->next;
             else
                 prev=curr;
-            curr=next;
-            if(next!=NULL)
-                next=curr->next;
+            curr=curr->next;
+           
         }
         return dummy.next;
     }
