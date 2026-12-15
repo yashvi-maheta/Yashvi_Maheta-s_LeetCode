@@ -17,7 +17,6 @@ public:
         dummy.next=head;
         ListNode* prev=&dummy;
         ListNode* curr=head;
-        ListNode* next=head->next;
         while(curr!=NULL){
             if(curr->val==val)
                 prev->next=curr->next;
