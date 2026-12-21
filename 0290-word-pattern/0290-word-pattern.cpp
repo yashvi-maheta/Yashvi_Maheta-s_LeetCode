@@ -18,8 +18,9 @@ public:
             mp1[pattern[i]]=res;
             mp2[res]=pattern[i];
             i++;
-            j++;
+            if(j<s.length())
+                j++;  //to skip space 
         }
-        return i==pattern.length()&& j>=s.length();
+        return i==pattern.length()&& j==s.length();
     }
 };
