@@ -1,0 +1,22 @@
+class Solution {
+public:
+    vector<int> toggleLightBulbs(vector<int>& bulbs) {
+        vector<int> res;
+        unordered_map<int,char> mp;
+        for(auto bulb:bulbs){
+            if(mp.find(bulb)!=mp.end()){
+                if(mp[bulb] == 'T')
+                    mp[bulb]='F';
+                else
+                    mp[bulb]='T';
+            }else
+                mp[bulb]='T';
+        }
+        for(auto p : mp){
+            if(p.second == 'T')
+                res.push_back(p.first);
+        }
+        sort(res.begin(),res.end());
+        return res;
+    }
+};
